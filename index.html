@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Charitable Management Systems, Inc.</title>
+<meta name="description" content="Charitable Management Systems, Inc. (CMS) is a program management firm and a leader in the development of donor branded charitable initiatives. The CMS advantage is in our focused commitment to develop quality programs that achieve your goals.  It’s that simple.  We bring no other objectives and serve no other constituents.  We offer a true partnership focused solely on achieving success for your charitable investments in both education and the community while providing visibility to you for your good works.">
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.6/jquery.min.js"></script>
+<script src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8/jquery-ui.min.js"></script>
+
+<script>
+  	$(document).ready(function() {
+
+         var j = 0;
+         var delay = 7000; //millisecond delay between cycles
+         function cycleThru(){
+                 var jmax = $("ul#slideboxer li").length -1;
+                 $("ul#slideboxer li:eq(" + j + ")")
+                         .animate({"opacity" : "1"} ,400)
+                         .animate({"opacity" : "1"}, delay)
+                         .animate({"opacity" : "0"}, 400, function(){
+                                 (j == jmax) ? j=0 : j++;
+                                 cycleThru();
+                         });
+                 };
+
+         cycleThru();
+    });
+</script>
+
+<link href='http://fonts.googleapis.com/css?family=Noto+Sans' rel='stylesheet' type='text/css'>
+<link href='http://fonts.googleapis.com/css?family=Prata' rel='stylesheet' type='text/css'>
+<link href="styleMain.css" rel="stylesheet" type="text/css">
+<link href="jquery.mSimpleSlidebox.css" media="screen" rel="stylesheet" type="text/css">
+
+<style>
+  html, body {
+    background-image: none;
+  }
+
+  #slideboxer li {
+    background-position: center;
+  }
+  </style>
+</head>
+
+<body>
+	<div class="headerContainer">
+    	<div class="header">
+          <a href="index.html" style="border: 0px none;">
+        	<div class="logo">
+        		<img src="https://charitablemanagementsystems.s3.amazonaws.com/sites/512e33be6173347527000006/theme/images/logoNew.png">
+        	</div>
+            </a>
+            <ul>
+              <li><a href="about-us.html">About Us</a></li>
+              <li><a href="clients.html">Clients</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="banner">
+    	<div class="slidebox">
+            <ul id="slideboxer" >
+                <li id="slideboxer1" style="background:url(https://charitablemanagementsystems.s3.amazonaws.com/sites/512e33be6173347527000006/pages/512e33be6173347527000008/files/Scroll_Community.jpg) no-repeat; background-size: 100%;">
+                  <div id="sideboxtxt1">
+
+						Strengthening communities by giving back
+
+                  </div>
+                </li>
+              <li id="slideboxer2" style=" opacity: 0; background:url(https://charitablemanagementsystems.s3.amazonaws.com/sites/512e33be6173347527000006/pages/512e33be6173347527000008/files/Scroll_Meeting.jpg) no-repeat; background-size: 100%;">
+                    <div id="sideboxtxt2">
+
+						Developing partnerships that provide an impact
+
+                  </div>
+                </li>
+                <li id="slideboxer3" style=" opacity: 0; background:url(https://charitablemanagementsystems.s3.amazonaws.com/sites/512e33be6173347527000006/pages/512e33be6173347527000008/files/Scroll_University.jpg) no-repeat; background-size: 100%;">
+                    <div id="sideboxtxt3">
+
+						Helping to provide educational opportunities to the workforce of tomorrow
+
+                  </div>
+                </li>
+                <li id="slideboxer4" style=" opacity: 0; background:url(https://charitablemanagementsystems.s3.amazonaws.com/sites/512e33be6173347527000006/pages/512e33be6173347527000008/files/Fund_Management.jpg) no-repeat; background-size: 100%;">
+                  	<div id="sideboxtxt4">
+
+						Leveraging your program funds to achieve maximum benefit
+
+                  </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+<div class="footer">
+    	<div class="footerConent">
+        	<table class="footerT" cellpadding="2">
+            	<tr>
+                	<td><p class="blurb">About Us</p></td>
+                	<td><p class="blurb">Services</p></td>
+                </tr>
+                <tr>
+                  <td><a href="executive-staff.html">Executive Staff</a></td>
+                  <td><a href="program-admin.html">Program Administration</a></td>
+                </tr>
+                <tr>
+                  <td><a href="history.html">History</a></td>
+                  <td><a href="strategic-planning.html">Strategic Planning</a></td>
+                </tr>
+                <tr>
+                  <td><a href="cms-foundation.html">CMS Foundation</a></td>
+                  <td><a href="fund-management.html">Fund Management</a></td>
+                </tr>
+                <tr>
+                  <td><a href="focus-one.html">Focus One</a></td>
+                  <td><a href="event-management.html">Event Management</a></td>
+                </tr>
+            </table>
+            <div class="contact">
+              <img src="https://charitablemanagementsystems.s3.amazonaws.com/sites/512e33be6173347527000006/theme/images/logoNew.png" alt="CMS logo">
+                <p>Charitable Management Sytems, Inc<br>
+                   PO Box 648<br>
+                   Naperville, IL  60566<br>
+                   (630) 428 - 2412</p>
+                <p><a href="privacy.pdf">Privacy Policy</a> | <a href="terms.pdf">Terms of Use</a></p>
+            </div>
+        </div>
+    </div>
+    <script>
+      (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+      (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+      m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+      })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+      ga('create', 'UA-56620933-4', 'auto');
+      ga('send', 'pageview');
+
+    </script>
+</body>
+</html>
