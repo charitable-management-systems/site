@@ -1,146 +1,181 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1">
-
-<title>Charitable Management Systems, Inc.</title>
-<meta name="description" content="Charitable Management Systems, Inc. (CMS) is a program management firm and a leader in the development of donor branded charitable initiatives. The CMS advantage is in our focused commitment to develop quality programs that achieve your goals.  It’s that simple.  We bring no other objectives and serve no other constituents.  We offer a true partnership focused solely on achieving success for your charitable investments in both education and the community while providing visibility to you for your good works.">
-<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.6/jquery.min.js"></script>
-<script src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8/jquery-ui.min.js"></script>
-
-<script>
-  	$(document).ready(function() {
-
-         var j = 0;
-         var delay = 7000; //millisecond delay between cycles
-         function cycleThru(){
-                 var jmax = $("ul#slideboxer li").length -1;
-                 $("ul#slideboxer li:eq(" + j + ")")
-                         .animate({"opacity" : "1"} ,400)
-                         .animate({"opacity" : "1"}, delay)
-                         .animate({"opacity" : "0"}, 400, function(){
-                                 (j == jmax) ? j=0 : j++;
-                                 cycleThru();
-                         });
-                 };
-
-         cycleThru();
-    });
-</script>
-
-<link href='http://fonts.googleapis.com/css?family=Noto+Sans' rel='stylesheet' type='text/css'>
-<link href='http://fonts.googleapis.com/css?family=Prata' rel='stylesheet' type='text/css'>
-<link href="styleMain.css" rel="stylesheet" type="text/css">
-<link href="jquery.mSimpleSlidebox.css" media="screen" rel="stylesheet" type="text/css">
-
-<style>
-  html, body {
-    background-image: none;
-  }
-
-  #slideboxer li {
-    background-position: center;
-  }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Charitable Management Systems, Inc.</title>
+  <meta name="description" content="Charitable Management Systems helps businesses and organizations build and run charitable programs: scholarships, grants, awards, matching gifts and fundraising events. Since 2001.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
-
 <body>
-	<div class="headerContainer">
-    	<div class="header">
-          <a href="index.html" style="border: 0px none;">
-        	<div class="logo">
-        		<img src="https://charitablemanagementsystems.s3.amazonaws.com/sites/512e33be6173347527000006/theme/images/logoNew.png">
-        	</div>
-            </a>
-            <ul>
-              <li><a href="about-us.html">About Us</a></li>
-              <li><a href="clients.html">Clients</a></li>
-              <li><a href="services.html">Services</a></li>
-              <li><a href="contact.html">Contact</a></li>
-            </ul>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="masthead">
+    <div class="wrap masthead__inner">
+      <a class="brand" href="./"><img src="img/logo.svg" alt="Charitable Management Systems" width="230" height="38"></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle__icon" aria-hidden="true"></span><span class="nav-toggle__label">Menu</span></button>
+      <nav id="site-nav" aria-label="Main">
+        <ul class="nav">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#foundation">Foundation</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a class="nav__cta" href="#contact">Contact us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__stage">
+      <div class="hero__media" aria-hidden="true">
+        <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="video/library3.jpg" data-clips="library3 library">
+          <source src="video/library3.mp4" type="video/mp4">
+        </video>
+      </div>
+      <button class="hero__toggle" type="button" aria-label="Pause background video">Pause video</button>
+      <div class="wrap hero__inner">
+        <div class="hero__copy">
+          <h1 id="hero-title">We build and run charitable programs for businesses and organizations.</h1>
+          <p class="hero__lede">Scholarships, awards and grants that support education and community outreach, managed by a team that works as an extension of your staff.</p>
+          <p class="hero__actions">
+            <a class="button button--light" href="#contact">Start a conversation</a>
+            <a class="hero__phone" href="tel:+16304282412">630.428.2412</a>
+          </p>
         </div>
+      </div>
+      </div>
+      <div class="facts">
+        <ul class="wrap facts__list">
+          <li><strong>Client Focused</strong> serving clients since 2001</li>
+          <li><strong>CMS Foundation</strong> our 501(c)(3) charitable arm, founded 2006</li>
+          <li><strong>Worldwide</strong> scholarships, awards and grants</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <div class="wrap about__grid">
+        <div>
+          <h2 id="about-title">About us</h2>
+          <p>Charitable Management Systems, Inc. is a professional services company helping businesses and organizations develop their charitable programs, including support for education and community outreach initiatives. The company began operations in 2001 and today is a multi-million dollar enterprise providing scholarships, awards and grants around the world.</p>
+        </div>
+        <div>
+          <h2>Our approach</h2>
+          <p>Our goal is to assist you in developing programs and ensuring that you receive the visibility and credit for your charitable initiatives. We generally operate as an extension of your staff, bringing expertise and human resources in a tailored package to best meet your needs and ensure your charitable initiatives achieve success.</p>
+        </div>
+        <figure class="principle">
+          <blockquote>
+            <p>We believe that each of our clients is our most important client.</p>
+          </blockquote>
+          <figcaption>This was our founding principle in 2001 and it continues to drive our success. You will always feel that way when working with our leadership and support team.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="services" class="section services" aria-labelledby="services-title">
+      <div class="wrap services__grid">
+        <div class="services__intro">
+          <h2 id="services-title">Services</h2>
+          <p>Charitable program development, implementation, administration and fundraising.</p>
+          <p>We tailor each initiative to support your core mission and give your efforts the visibility they deserve.</p>
+        </div>
+        <ul class="programs" aria-label="Program types">
+          <li>Named program opportunities</li>
+          <li>Scholarship programs</li>
+          <li>Grant making</li>
+          <li>Award programs</li>
+          <li>Employee matching gifts</li>
+          <li>Consulting</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="pair">
+      <section id="foundation" class="panel panel--teal" aria-labelledby="foundation-title">
+        <div class="panel__inner">
+          <h2 id="foundation-title">CMS Foundation</h2>
+          <p>To further support our clients, the CMS Foundation, Inc. was established in 2006 as a 501(c)(3) not-for-profit. The CMS Foundation acts as the charitable arm of Charitable Management Systems and gives you a smooth way to fund your program initiatives, tax deductible to the extent of the law.</p>
+        </div>
+      </section>
+      <section id="events" class="panel panel--mist" aria-labelledby="events-title">
+        <div class="panel__inner">
+          <h2 id="events-title">Event management</h2>
+          <p>CMS, along with the CMS Foundation, helps clients plan and administer fundraising events that bring additional resources to their charitable activities. These events have generated millions of dollars in additional charitable funds.</p>
+          <ul class="events" aria-label="Event types">
+            <li>Golf outings</li>
+            <li>Dinners</li>
+            <li>Casino nights</li>
+            <li>Themed parties</li>
+          </ul>
+        </div>
+      </section>
     </div>
 
-    <div class="banner">
-    	<div class="slidebox">
-            <ul id="slideboxer" >
-                <li id="slideboxer1" style="background:url(https://charitablemanagementsystems.s3.amazonaws.com/sites/512e33be6173347527000006/pages/512e33be6173347527000008/files/Scroll_Community.jpg) no-repeat; background-size: 100%;">
-                  <div id="sideboxtxt1">
-
-						Strengthening communities by giving back
-
-                  </div>
-                </li>
-              <li id="slideboxer2" style=" opacity: 0; background:url(https://charitablemanagementsystems.s3.amazonaws.com/sites/512e33be6173347527000006/pages/512e33be6173347527000008/files/Scroll_Meeting.jpg) no-repeat; background-size: 100%;">
-                    <div id="sideboxtxt2">
-
-						Developing partnerships that provide an impact
-
-                  </div>
-                </li>
-                <li id="slideboxer3" style=" opacity: 0; background:url(https://charitablemanagementsystems.s3.amazonaws.com/sites/512e33be6173347527000006/pages/512e33be6173347527000008/files/Scroll_University.jpg) no-repeat; background-size: 100%;">
-                    <div id="sideboxtxt3">
-
-						Helping to provide educational opportunities to the workforce of tomorrow
-
-                  </div>
-                </li>
-                <li id="slideboxer4" style=" opacity: 0; background:url(https://charitablemanagementsystems.s3.amazonaws.com/sites/512e33be6173347527000006/pages/512e33be6173347527000008/files/Fund_Management.jpg) no-repeat; background-size: 100%;">
-                  	<div id="sideboxtxt4">
-
-						Leveraging your program funds to achieve maximum benefit
-
-                  </div>
-                </li>
-            </ul>
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <div class="wrap contact__grid">
+        <div class="contact__intro">
+          <h2 id="contact-title">Contact us</h2>
+          <p>Tell us about the program or event you have in mind. We'll get back to you to talk it through.</p>
+          <address>
+            Charitable Management Systems, Inc.<br>
+            PO Box 648<br>
+            Naperville, IL 60566<br>
+            <a href="tel:+16304282412">630.428.2412</a>
+          </address>
         </div>
+
+        <form class="form" id="contact-form" novalidate data-endpoint="" data-mailto="jrlaubenstein@totalcms.com">
+          <div class="field">
+            <label for="first-name">First name</label>
+            <input id="first-name" name="first_name" type="text" autocomplete="given-name" required>
+          </div>
+          <div class="field">
+            <label for="last-name">Last name</label>
+            <input id="last-name" name="last_name" type="text" autocomplete="family-name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="phone">Cell phone</label>
+            <input id="phone" name="cell_phone" type="tel" autocomplete="tel">
+          </div>
+          <div class="field field--wide">
+            <label for="message">Inquiries, questions or comments</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+          </div>
+          <div class="field field--wide consent">
+            <input id="sms-consent" name="sms_consent" type="checkbox" value="yes">
+            <label for="sms-consent">I/We consent to receiving text messages in response to this inquiry and in a manner consistent with the Charitable Management Systems, Inc. <a href="privacy.html">Privacy Policy</a>.</label>
+          </div>
+          <div class="field--wide form__footer">
+            <button class="button" type="submit">Send inquiry</button>
+            <p class="form__status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <img class="footer__logo" src="img/logo-reversed.svg" alt="Charitable Management Systems" width="200" height="33">
+      <p>Charitable Management Systems, Inc., PO Box 648, Naperville, IL 60566. Tel: <a href="tel:+16304282412">630.428.2412</a></p>
+      <ul class="footer__links">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Use</a></li>
+      </ul>
     </div>
+  </footer>
 
-<div class="footer">
-    	<div class="footerConent">
-        	<table class="footerT" cellpadding="2">
-            	<tr>
-                	<td><p class="blurb">About Us</p></td>
-                	<td><p class="blurb">Services</p></td>
-                </tr>
-                <tr>
-                  <td><a href="executive-staff.html">Executive Staff</a></td>
-                  <td><a href="program-admin.html">Program Administration</a></td>
-                </tr>
-                <tr>
-                  <td><a href="history.html">History</a></td>
-                  <td><a href="strategic-planning.html">Strategic Planning</a></td>
-                </tr>
-                <tr>
-                  <td><a href="cms-foundation.html">CMS Foundation</a></td>
-                  <td><a href="fund-management.html">Fund Management</a></td>
-                </tr>
-                <tr>
-                  <td><a href="focus-one.html">Focus One</a></td>
-                  <td><a href="event-management.html">Event Management</a></td>
-                </tr>
-            </table>
-            <div class="contact">
-              <img src="https://charitablemanagementsystems.s3.amazonaws.com/sites/512e33be6173347527000006/theme/images/logoNew.png" alt="CMS logo">
-                <p>Charitable Management Sytems, Inc<br>
-                   PO Box 648<br>
-                   Naperville, IL  60566<br>
-                   (630) 428 - 2412</p>
-                <p><a href="privacy.pdf">Privacy Policy</a> | <a href="terms.pdf">Terms of Use</a></p>
-            </div>
-        </div>
-    </div>
-    <script>
-      (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-      (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-      m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-      })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-
-      ga('create', 'UA-56620933-4', 'auto');
-      ga('send', 'pageview');
-
-    </script>
+  <script src="js/hero-video.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/nav.js"></script>
 </body>
 </html>
