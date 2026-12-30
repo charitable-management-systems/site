@@ -243,6 +243,8 @@ address { font-style: normal; color: var(--ink-soft); line-height: 1.7; margin-t
 .consent label { font-weight: 400; font-size: 0.95rem; color: var(--ink-soft); line-height: 1.5; }
 
 .form__footer { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; }
+/* Spam trap: hidden from people, left in place for bots. */
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .form__status { margin: 0; font-size: 1rem; }
 
 /* ---------- Footer ---------- */

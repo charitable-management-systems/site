@@ -1,0 +1,15 @@
+{
+  "name": "cms-contact",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Contact form for totalcms.com: emails inquiries through Microsoft 365",
+  "main": "src/functions/*.js",
+  "type": "module",
+  "scripts": {
+    "start": "func start",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@azure/functions": "^4.17.1"
+  }
+}
